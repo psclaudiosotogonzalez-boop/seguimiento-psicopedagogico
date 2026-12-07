@@ -1,4 +1,4 @@
-import{J as fe}from"./jszip.min-S8Pla7X0.js";import"./index-BoRV4mwL.js";/*
+import{J as fe}from"./jszip.min-BBIh_5Qt.js";import"./index-C_lnj25r.js";/*
  * @license
  * docx-preview <https://github.com/VolodymyrBaydalka/docxjs>
  * Released under Apache License 2.0  <https://github.com/VolodymyrBaydalka/docxjs/blob/master/LICENSE>
